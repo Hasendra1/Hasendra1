@@ -28,7 +28,7 @@ Right now, I'm actively sharpening my skills in **deep-dive forensics, threat hu
 ### Current Focus & Labs
 - **SOC L2 Field Notes:** Documenting full-scope DFIR investigations, hypothesis-driven threat hunts, custom Sigma/KQL/SPL rules, and containment playbooks.
 - **Home Lab:** Running isolated, self-hosted security labs with VMware Workstation, pfSense, Active Directory, Wazuh, and Kali Linux to simulate attacks and practice log analysis.
-- **Certifications in Progress:** Microsoft SC-200 & Cisco CCNA
+
 
 ---
 
